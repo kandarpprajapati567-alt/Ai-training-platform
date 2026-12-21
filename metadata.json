@@ -1,0 +1,6 @@
+{
+  "name": "No-Code Neural Network Studio",
+  "description": "A single-file, mobile-responsive browser studio to build, train, test, and export custom neural networks with TensorFlow.js and Chart.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
